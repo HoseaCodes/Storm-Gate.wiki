@@ -157,3 +157,4 @@ Finally, run ``sudo certbot --nginx`` and follow the prompts to generate certifi
 - https://www.youtube.com/watch?v=oHAQ3TzUTro
 - https://www.youtube.com/watch?v=_EBARqreeao
 - https://dev.to/drsimplegraffiti/from-code-to-the-cloud-a-step-by-step-guide-to-deploying-your-nodejs-app-on-aws-ec2-4300
+- https://dev.to/ashirbadgudu/nginx-installation-https-ssl-setup-with-certbot-in-aws-ec2-1ee6
