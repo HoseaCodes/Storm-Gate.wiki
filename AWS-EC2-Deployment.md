@@ -12,6 +12,60 @@ A step-by-step guide guide for deploying a NodeJS Application on AWS EC2 using N
 
 Click on instances in the Instances section of the EC2 dashboard. A window with a series of steps will open up when you click on ‘Launch Instance’. Ensure that the ‘Free tier only’ option is selected. 
 
+## Build a Linux instance.
+
+### Change to root user
+
+```Sudo```: Super User Do; allows a user with proper permissions to execute a command as another user, such as the superuser.
+
+```su```: Switch User; allows you to switch to another user account without logging out of your current terminal session.
+
+the ```-``` flag is used to preserve the environment variables
+
+### Install nvm
+
+nvm is a version manager for nodejs. It allows you to install multiple versions of nodejs and switch between them easily.
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+```
+
+### Activate nvm
+
+We need to activate nvm so that we can use it in the current terminal session
+
+```bash
+. ~/.nvm/nvm.sh
+```
+
+### Install node
+
+Install the latest version of node using nvm
+
+```bash
+nvm install node
+```
+
+### Install git
+
+Git is need to clone the repo we created earlier
+
+```bash
+yum install git -y
+```
+### Check if node is installed
+
+We have the latest version of node installed
+
+```bash
+node -v
+```
+
+### Check if git is installed
+
+```bash
+git --version
+```
 
 Run these commands (for AWS Linux 2):
 
