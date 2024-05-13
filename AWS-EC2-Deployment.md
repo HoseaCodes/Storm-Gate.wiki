@@ -8,6 +8,11 @@ A step-by-step guide guide for deploying a NodeJS Application on AWS EC2 using N
 1. Launch your node app using pm2.
 1. Set up nginx to run your app on port 80.
 
+## Starting out with EC2
+
+Click on instances in the Instances section of the EC2 dashboard. A window with a series of steps will open up when you click on ‘Launch Instance’. Ensure that the ‘Free tier only’ option is selected. 
+
+
 Run these commands (for AWS Linux 2):
 
 install Nginx
@@ -94,3 +99,4 @@ Finally, run ``sudo certbot --nginx`` and follow the prompts to generate certifi
 - https://steve-mu.medium.com/setup-ec2-with-nginx-reverse-proxy-and-ssl-certificate-by-lets-encrypt-b3feeaf4195f
 - https://www.youtube.com/watch?v=yhiuV6cqkNs
 - https://github.com/saasscaleup/nodejs-ssl-server
+- https://medium.com/@chiragmehta900/deploy-a-node-js-application-on-aws-ec2-with-nginx-with-ssl-47fb163d0909
