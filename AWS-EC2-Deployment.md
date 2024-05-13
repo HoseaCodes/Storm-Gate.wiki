@@ -30,3 +30,6 @@ $ sudo service nginx start
 7. Then install pm2 process manager to keep your app up and running
 8. Open up your browser and enter your public IP followed by your app’s port number (e.g. http://<PUBLICIP>:<PORT NUMBER>). You will be able to see your application loading.
 
+## References
+
+- https://rajsm139.medium.com/deploy-a-nodejs-application-on-aws-ec2-using-amazon-linux-2-ami-and-nginx-26e49a4657fc
