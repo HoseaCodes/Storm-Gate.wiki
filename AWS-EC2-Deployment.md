@@ -2,21 +2,21 @@ A basic setup guide for deploying a NodeJS Application on AWS EC2 using NGINX. T
 
 install Nginx
 
-‘’’bash
+```bash
 $ sudo yum install nginx
-‘’’
+```
 
 To verify installation
 
-‘’’bash
+```bash
 $ nginx -v
-‘’’
+```
 
 To start Nginx, type
 
-‘’’bash
+```bash
 $ sudo service nginx start
-‘’’
+```
 
 
 ## Cloning your repository to the EC2 Instance
