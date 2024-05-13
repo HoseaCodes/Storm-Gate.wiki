@@ -155,3 +155,4 @@ Finally, run ``sudo certbot --nginx`` and follow the prompts to generate certifi
 - https://github.com/saasscaleup/nodejs-ssl-server
 - https://medium.com/@chiragmehta900/deploy-a-node-js-application-on-aws-ec2-with-nginx-with-ssl-47fb163d0909
 - https://www.youtube.com/watch?v=oHAQ3TzUTro
+- https://www.youtube.com/watch?v=_EBARqreeao
